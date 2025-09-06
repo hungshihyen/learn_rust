@@ -1,0 +1,12 @@
+[package]
+name = "rust-learning"
+version = "0.1.0"
+edition = "2024"
+authors = ["Andrew <flowingcash911@gmail.com>"]
+description = "Rust 學習專案：演算法練習和 Rust 語言學習"
+
+[dependencies]
+# LeetCode 解題可能用到的依賴
+
+[dev-dependencies]
+# 測試相關依賴

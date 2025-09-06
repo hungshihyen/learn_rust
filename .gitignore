@@ -1,0 +1,25 @@
+# Rust 編譯產生的檔案
+/target/
+Cargo.lock
+
+# IDE 和編輯器檔案
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS 系統檔案
+.DS_Store
+
+# 暫存和備份檔案
+*.tmp
+*.bak
+
+# 測試覆蓋率報告
+tarpaulin-report.html
+lcov.info
+
+# 效能分析檔案
+perf.data*
+flamegraph.svg
